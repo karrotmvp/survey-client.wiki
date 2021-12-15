@@ -1,6 +1,7 @@
 # 설문 통계 뷰 
 
-https://user-images.githubusercontent.com/68339352/146109982-0c409886-3e7b-442a-a0a9-5eb602910b29.mp4
+![Screen_Recording_20211215-105744_Karrot-Alpha-Debug](https://user-images.githubusercontent.com/68339352/146111362-c48f2060-1e14-4a7f-8029-c917d0fd0636.gif)
+
 
 
 # 설문 작성 뷰
